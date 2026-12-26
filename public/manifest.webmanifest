@@ -1,0 +1,10 @@
+{
+  "name": "PocketLedger",
+  "short_name": "PocketLedger",
+  "description": "A clearer way to organise your money.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#172b52",
+  "icons": []
+}
